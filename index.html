@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Links</title>
+
+        <style>
+
+            :root {
+                --logo-size: 110px;
+                --icon-size: 32px;
+            }
+
+            body {
+                font-family: Roboto, Helvetica, Arial, sans-serif;
+                font-size: 14px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                margin: 0;
+                padding: 0;
+            }
+
+            header {
+                padding-top: 50px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            section {
+                max-width: 320px;
+                width: 100%;
+            }
+
+            .logo {
+                width: 110px;
+                height: 110px;
+                border-radius: 50%;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+                margin: 0.5em 0;
+            }
+
+            h2 {
+                font-size: 1.6rem;
+                display: flex;
+                align-items: center;
+                gap: 0.5em;
+            }
+
+            .links {
+                display: flex;
+                flex-direction: column;
+                gap: 1.5em;
+            }
+
+            .link {
+                display: flex;
+                align-items: center;
+                gap: 0.5em;
+                color: #0088cc;
+                text-decoration: none;
+            }
+
+            .link:hover {
+                text-decoration: underline;
+            }
+
+            .button {
+                height: 52px;
+                border: none;
+                display: flex;
+                padding: 0 3em;
+                justify-content: center;
+                align-items: center;
+                background: #0088cc;
+                border-radius: 26px;
+                color: white;
+                font-weight: bold;
+                text-transform: uppercase;
+                cursor: pointer;
+                text-decoration: none;
+            }
+
+            .button:hover {
+                background: #0077b3;
+            }
+
+            .icon {
+                width: 32px;
+                height: 32px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <img
+                class="logo"
+                src="https://links.azdeus.com/images/i.jpg"
+                alt=""
+            >
+            <h1>Сергей Щербина</h1>
+        </header>
+        <main>
+            <section>
+                <h2>
+                    В соцсетях
+                </h2>
+
+                <div class="links">
+                    <a
+                        class="link"
+                        href="https://t.me/sergey_scherbina_channel">
+                        <img
+                            class="icon"
+                            src="https://links.azdeus.com/images/telegram.svg"
+                        >
+                        Telegram
+                    </a>
+                    <a
+                        class="link"
+                        href="https://www.instagram.com/sergey.k.scherbina">
+                        <img
+                            class="icon"
+                            src="https://links.azdeus.com/images/instagram.svg"
+                        >
+                        Instagram
+                    </a>
+                    <a
+                        class="link"
+                        href="https://www.facebook.com/sergey.k.scherbina"
+                    >
+                        <img
+                            class="icon"
+                            src="https://links.azdeus.com/images/facebook.svg"
+                        >
+                        Facebook
+                    </a>
+                    <a
+                        class="link"
+                        href="https://www.tiktok.com/@azdeus"
+                    >
+                        <img
+                            class="icon"
+                            src="https://links.azdeus.com/images/tiktok.svg"
+                        >
+                        Tiktok
+                    </a>
+                </div>
+            </section>
+
+            <section>
+                <h2>Школа</h2>
+                <a
+                    class="button"
+                    href="https://sergeyscherbina.school/"
+                >
+                    Сайт Школы
+                </a>
+            </section>
+        </main>
+        <footer>
+
+        </footer>
+    </body>
+</html>
